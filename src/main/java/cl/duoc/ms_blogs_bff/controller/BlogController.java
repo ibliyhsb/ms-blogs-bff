@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/blogs")
+@RequestMapping("/bff/blogs")
 public class BlogController {
 
     private final BlogService service;
